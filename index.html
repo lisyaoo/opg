@@ -2,226 +2,254 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Основы проектной деятельности — конспекты</title>
+<title>Основы проектной деятельности — 7 уроков</title>
 <style>
-:root{--bg:#f4f6fb;--paper:#fff;--ink:#17243a;--muted:#718096;--blue:#2456a6;--navy:#13294b;--line:#e4e9f2;--soft:#edf3ff;--green:#198754}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.6 Inter,Segoe UI,Arial,sans-serif}
-header{background:linear-gradient(120deg,#10294d,#1e4b87);color:#fff;padding:26px max(22px,calc((100vw - 1200px)/2)) 24px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:15px}.brand{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#b9c9e5}
-h1{font-size:clamp(25px,4vw,38px);line-height:1.15;margin:15px 0 8px}.subtitle{color:#d5e1f4;margin:0;max-width:680px}
-.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}.stat{border:1px solid #49658b;background:#ffffff12;border-radius:12px;padding:8px 13px;font-size:13px}
-.shell{max-width:1200px;margin:24px auto;padding:0 18px;display:grid;grid-template-columns:270px minmax(0,1fr);gap:22px}
-aside{align-self:start;position:sticky;top:15px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px;max-height:calc(100vh - 30px);overflow:auto}
-.side-title{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);margin:2px 8px 10px}
-nav button{width:100%;text-align:left;border:0;background:transparent;color:#40516a;padding:10px 11px;border-radius:9px;cursor:pointer;font:inherit;font-size:13px;margin:2px 0}
-nav button:hover{background:#f2f5fa}nav button.active{background:var(--soft);color:var(--blue);font-weight:700}
-main{min-width:0}.toolbar{display:flex;gap:10px;margin-bottom:16px}.search{flex:1;min-width:0;border:1px solid var(--line);background:#fff;border-radius:11px;padding:12px 14px;font:inherit;outline:none}.search:focus{border-color:#8eafe6;box-shadow:0 0 0 3px #2456a614}
-.btn{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 13px;border-radius:10px;cursor:pointer;font:inherit}.btn.primary{background:var(--blue);color:#fff;border-color:var(--blue)}
-.panel{display:none;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,30px);box-shadow:0 5px 20px #1a2c4810}.panel.active{display:block}
-.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--blue);font-weight:800}
-h2{font-size:27px;line-height:1.25;margin:6px 0 10px}h3{font-size:17px;margin:23px 0 8px}p{margin:8px 0;color:#3e4d63}
-.lead{font-size:16px;color:#42536d;max-width:850px}.callout{background:#f0f5ff;border-left:3px solid var(--blue);padding:12px 15px;border-radius:0 10px 10px 0;margin:16px 0}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:13px 0}.tile{border:1px solid var(--line);border-radius:12px;padding:13px;background:#fff}.tile b{display:block;margin-bottom:4px}.tile p{font-size:13px;margin:0}
-ul,ol{padding-left:22px;color:#3e4d63}li{margin:5px 0}.table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}.table th,.table td{border:1px solid var(--line);padding:9px;text-align:left;vertical-align:top}.table th{background:#f4f7fc}
-.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}.tag{font-size:11px;color:#47638d;background:#eef3fb;border-radius:20px;padding:4px 9px}
-details{border:1px solid var(--line);border-radius:10px;padding:11px 13px;margin:9px 0}summary{cursor:pointer;font-weight:650}
-.flash{border:1px solid var(--line);border-radius:14px;padding:20px;margin:12px 0;min-height:145px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;background:linear-gradient(135deg,#fff,#f6f9ff)}
-.flash small{color:var(--muted);text-transform:uppercase;letter-spacing:.1em}.flash strong{font-size:20px;margin:8px 0}.flash .answer{display:none;color:#40516a}.flash.show .answer{display:block}.flash.show strong{font-size:16px}
-.q{border:1px solid var(--line);padding:15px;border-radius:12px;margin:12px 0}.q label{display:block;padding:7px 9px;border-radius:8px;cursor:pointer}.q label:hover{background:#f4f7fc}.result{font-weight:700;margin-top:12px}
-footer{max-width:1200px;margin:0 auto;padding:0 18px 30px;color:var(--muted);font-size:12px}
-@media(max-width:800px){.shell{grid-template-columns:1fr}aside{position:static;max-height:none}nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}}
-
-/* PINK EDITION — refreshed visual system */
-:root{--bg:#a18d99;--paper:#fff;--ink:#4b3440;--muted:#a58b98;--blue:#d83e78;--navy:#bd2d67;--line:#f2dce5;--soft:#fde8f0;--green:#d83e78}
-html{scroll-behavior:smooth}
-body{background:#a18d99;color:var(--ink);font-family:Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.01em}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 8% 18%,#ffffff18 0 2px,transparent 3px),radial-gradient(circle at 92% 78%,#ffffff18 0 3px,transparent 4px);z-index:-1}
-header{background:#fff;color:var(--ink);max-width:1180px;margin:26px auto 0;padding:26px 34px 25px;border-radius:28px 28px 0 0;box-shadow:0 12px 30px #4c30401c;position:relative;overflow:hidden}
-header:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;right:5%;top:-120px;background:#f8d7e3;z-index:0}
-header>*{position:relative;z-index:1}
-.top{align-items:center}.brand{color:#c25b80;font-size:10px;font-weight:800;letter-spacing:.18em}
-.top>div:last-child{background:#fce5ee;color:#c02e68;border-radius:30px;padding:8px 14px;font-weight:800;font-size:12px}
-h1{color:#c52f6b;font-size:clamp(27px,4vw,39px);letter-spacing:-.04em;margin:19px 0 8px}
-.subtitle{color:#9a7e8b}
-.stats{gap:9px;margin-top:20px}.stat{background:#fff5f8;border:1px solid #f4dce6;color:#9e5874;border-radius:30px;padding:8px 13px;font-size:12px}
-.shell{max-width:1180px;margin:0 auto auto;padding:22px 22px 30px;background:#fff;border-radius:0 0 28px 28px;grid-template-columns:245px minmax(0,1fr);gap:20px;box-shadow:0 18px 34px #4c304022}
-aside{background:#fff8fa;border:1px solid #f5e2e9;border-radius:22px;padding:15px;top:15px;box-shadow:0 5px 16px #b64c7610}
-.side-title{color:#c06b89;font-weight:800;font-size:10px;letter-spacing:.16em}
-nav button{color:#876575;border-radius:13px;padding:11px 12px;font-size:12px;transition:.18s}
-nav button:hover{background:#fdebf2;color:#c02e68;transform:translateX(2px)}
-nav button.active{background:#d83e78;color:#fff;box-shadow:0 5px 12px #d83e7835}
-.toolbar{margin-bottom:14px}.search{border:1px solid #f1dce5;border-radius:14px;background:#fff9fb;color:#563c48;padding:13px 15px}
-.search:focus{border-color:#e47ca2;box-shadow:0 0 0 3px #d83e7815}
-.btn{border:1px solid #f0d7e1;background:#fff;color:#a34b6e;border-radius:13px;padding:11px 15px;font-size:13px;transition:.18s}
-.btn:hover{background:#fff0f5;transform:translateY(-1px)}
-.btn.primary{background:#d83e78;border-color:#d83e78;color:#fff;box-shadow:0 5px 12px #d83e7830}
-.panel{border:1px solid #f3e0e8;border-radius:22px;padding:clamp(20px,3vw,32px);box-shadow:0 8px 24px #a94b7010}
-.eyebrow{color:#d04479;font-size:10px;letter-spacing:.16em}
-h2{color:#583b49;font-size:clamp(23px,3vw,29px);letter-spacing:-.035em}
-h3{color:#b73569;font-size:16px;margin-top:25px}
-p{color:#7d6672}.lead{color:#795c6b}
-.callout{background:#fff0f5;border-left:3px solid #d83e78;color:#81536a;border-radius:0 13px 13px 0}
-.grid{gap:12px}.tile{border:1px solid #f3dfe7;border-radius:16px;background:#fffafd;padding:15px;transition:.18s}
-.tile:hover{border-color:#e9a9c1;transform:translateY(-2px);box-shadow:0 7px 17px #c34a7710}
-.tile b{color:#a73565}.tile p{color:#896f7c}
-.table th,.table td{border-color:#f1dce5}.table th{background:#fff0f5;color:#a33e68}
-.tag{background:#fde8f0;color:#a84b70}
-details{border-color:#f1dce5;border-radius:13px}summary{color:#a43b68}
-.flash{border:1px solid #f0d5e0;border-radius:20px;background:linear-gradient(145deg,#fffafd,#fdebf2);box-shadow:0 8px 22px #b44d7412}
-.flash small{color:#bd6b8b}.flash strong{color:#a83266}.flash .answer{color:#795c6b}
-.q{border:1px solid #f1dce5;border-radius:16px;background:#fffafd}.q label:hover{background:#fff0f5}
-.q input{accent-color:#d83e78}
-.result{color:#bd326c}
-footer{color:#f9eaf0;padding:18px 22px 30px}
-@media(max-width:800px){
- header{margin:12px 12px 0;padding:22px 20px;border-radius:24px 24px 0 0}
- .shell{margin:0 12px;padding:15px;grid-template-columns:1fr;border-radius:0 0 24px 24px}
- aside{position:static;max-height:none;border-radius:18px}
- nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
- nav button{margin:0;padding:10px;font-size:11px}
- .toolbar{flex-wrap:wrap}.search{flex-basis:100%}
- .panel{border-radius:18px;padding:20px}
- .grid{grid-template-columns:1fr}
-}
-@media(max-width:430px){.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.stat{text-align:center}.top{align-items:flex-start}}
-
+:root{--bg:#a18d99;--paper:#fff;--ink:#4b3440;--muted:#987d8a;--pink:#d83e78;--soft:#fde8f0;--line:#f1dce5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,"Segoe UI",Arial,sans-serif}
+header{max-width:1180px;margin:24px auto 0;padding:27px 34px 25px;background:#fff;border-radius:26px 26px 0 0;box-shadow:0 12px 30px #4c30401c;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;right:5%;top:-135px;background:#f8d7e3}
+header>*{position:relative;z-index:1}.top{display:flex;justify-content:space-between;align-items:center}.brand{font-size:10px;font-weight:800;letter-spacing:.18em;color:#c25b80;text-transform:uppercase}.mark{background:#fce5ee;color:#c02e68;border-radius:30px;padding:8px 14px;font-weight:800;font-size:12px}
+h1{font-size:clamp(27px,4vw,39px);line-height:1.15;letter-spacing:-.04em;color:#c52f6b;margin:19px 0 8px}.subtitle{margin:0;color:#9a7e8b;max-width:720px}
+.stats{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}.stat{background:#fff5f8;border:1px solid #f4dce6;color:#9e5874;border-radius:30px;padding:8px 13px;font-size:12px}
+.shell{max-width:1180px;margin:0 auto;padding:22px;background:#fff;border-radius:0 0 26px 26px;display:grid;grid-template-columns:250px minmax(0,1fr);gap:20px;box-shadow:0 18px 34px #4c304022}
+aside{align-self:start;position:sticky;top:14px;background:#fff8fa;border:1px solid #f5e2e9;border-radius:20px;padding:15px;max-height:calc(100vh - 28px);overflow:auto}.side-title{font-size:10px;font-weight:800;letter-spacing:.16em;color:#c06b89;margin:3px 8px 10px;text-transform:uppercase}
+nav{display:grid;gap:4px}nav button{border:0;text-align:left;background:transparent;color:#876575;border-radius:12px;padding:11px 12px;cursor:pointer;font:inherit;font-size:12px;line-height:1.4}nav button:hover{background:#fdebf2;color:#c02e68}nav button.active{background:#d83e78;color:#fff;box-shadow:0 5px 12px #d83e7835}
+main{min-width:0}.toolbar{display:flex;gap:9px;margin-bottom:14px}.search{flex:1;min-width:0;border:1px solid #f1dce5;border-radius:14px;background:#fff9fb;color:#563c48;padding:12px 15px;font:inherit;outline:none}.search:focus{border-color:#e47ca2;box-shadow:0 0 0 3px #d83e7815}
+.btn{border:1px solid #f0d7e1;background:#fff;color:#a34b6e;border-radius:13px;padding:10px 14px;cursor:pointer;font:inherit;font-size:13px}.btn.primary{background:#d83e78;border-color:#d83e78;color:#fff;box-shadow:0 5px 12px #d83e7830}
+.panel{display:none;border:1px solid #f3e0e8;border-radius:21px;padding:clamp(20px,3vw,32px);box-shadow:0 8px 24px #a94b7010}.panel.active{display:block}.eyebrow{color:#d04479;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+h2{font-size:clamp(23px,3vw,29px);line-height:1.25;color:#583b49;letter-spacing:-.035em;margin:7px 0 12px}h3{font-size:16px;color:#b73569;margin:25px 0 8px}h4{font-size:14px;color:#a33e68;margin:17px 0 5px}p{color:#7d6672;margin:8px 0}.lead{font-size:16px;color:#795c6b}
+.callout{background:#fff0f5;border-left:3px solid #d83e78;color:#81536a;border-radius:0 13px 13px 0;padding:12px 15px;margin:16px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:13px 0}.tile{border:1px solid #f3dfe7;border-radius:16px;background:#fffafd;padding:15px}.tile b{display:block;color:#a73565;margin-bottom:4px}.tile p{font-size:13px;margin:0}
+ul,ol{padding-left:22px;color:#7d6672}li{margin:5px 0}.table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13px}.table th,.table td{border:1px solid #f1dce5;padding:9px;text-align:left;vertical-align:top}.table th{background:#fff0f5;color:#a33e68}
+.tag{display:inline-block;background:#fde8f0;color:#a84b70;border-radius:20px;padding:4px 9px;font-size:11px;margin:3px 4px 3px 0}
+.flash{border:1px solid #f0d5e0;border-radius:20px;padding:20px;margin:12px 0;min-height:145px;display:flex;flex-direction:column;justify-content:center;cursor:pointer;background:linear-gradient(145deg,#fffafd,#fdebf2)}.flash small{color:#bd6b8b}.flash strong{font-size:19px;color:#a83266;margin:8px 0}.flash .answer{display:none;color:#795c6b}.flash.show .answer{display:block}.q{border:1px solid #f1dce5;border-radius:16px;background:#fffafd;padding:15px;margin:12px 0}.q label{display:block;padding:7px 9px;border-radius:8px;cursor:pointer;color:#795c6b}.q label:hover{background:#fff0f5}.q input{accent-color:#d83e78}.result{font-weight:700;color:#bd326c;margin-top:12px}
+footer{max-width:1180px;margin:0 auto;padding:18px 22px 30px;color:#f9eaf0;font-size:12px}
+@media(max-width:820px){header{margin:12px 12px 0;padding:22px 20px;border-radius:23px 23px 0 0}.shell{margin:0 12px;padding:15px;grid-template-columns:1fr;border-radius:0 0 23px 23px}aside{position:static;max-height:none}nav{grid-template-columns:repeat(2,minmax(0,1fr))}.toolbar{flex-wrap:wrap}.search{flex-basis:100%}.panel{padding:20px}.grid{grid-template-columns:1fr}}
+@media(max-width:430px){.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.stat{text-align:center}nav button{font-size:11px;padding:9px}}
 </style>
 </head>
 <body>
-<header><div class="top"><div class="brand">Электронный конспект · Учебный курс</div><div>ОПД</div></div>
-<h1>Основы проектной деятельности</h1><p class="subtitle">Краткие конспекты по учебным материалам, ключевые определения и инструменты для повторения.</p>
-<div class="stats"><div class="stat">7 тематических разделов</div><div class="stat">Краткая теория</div><div class="stat">Карточки и тест</div><div class="stat" id="progress">Изучено: 0 из 7</div></div></header>
+<header><div class="top"><div class="brand">Электронный конспект · Учебный курс</div><div class="mark">ОПД</div></div>
+<h1>Основы проектной деятельности</h1><p class="subtitle">Семь уроков в той последовательности, в которой они проходили. В каждом уроке собраны все заявленные темы занятия.</p>
+<div class="stats"><div class="stat">7 уроков</div><div class="stat">Тематические конспекты</div><div class="stat">Карточки и тест</div><div class="stat" id="progress">Изучено: 0 из 7</div></div></header>
 <div class="shell">
-<aside><div class="side-title">Материалы курса</div><nav id="nav">
-<button class="active" data-page="intro">01 · Введение в проект</button>
-<button data-page="strategy">02 · Стратегия и отбор</button>
-<button data-page="cost">03 · Сроки и стоимость</button>
-<button data-page="testing">04 · Испытания и ПМИ</button>
-<button data-page="docs">05 · Документирование</button>
-<button data-page="automation">06 · Автоматизация документации</button>
-<button data-page="presentation">07 · Выступление и презентация</button>
-<button data-page="cards">Карточки для повторения</button>
+<aside><div class="side-title">Программа курса</div><nav id="nav">
+<button class="active" data-page="lesson1">Урок 1 · Документирование</button>
+<button data-page="lesson2">Урок 2 · Документы и оценка</button>
+<button data-page="lesson3">Урок 3 · ПМИ и проект</button>
+<button data-page="lesson4">Урок 4 · Содержание и расписание</button>
+<button data-page="lesson5">Урок 5 · Маркетинг в ИТ</button>
+<button data-page="lesson6">Урок 6 · Планирование и управление</button>
+<button data-page="lesson7">Урок 7 · Контроль и команда</button>
+<button data-page="cards">Карточки по урокам</button>
 <button data-page="quiz">Проверка знаний</button>
 </nav></aside>
-<main>
-<div class="toolbar"><input class="search" id="search" placeholder="Поиск по конспектам и определениям…"><button class="btn" id="reset">Сбросить прогресс</button></div>
-<section class="panel active" id="intro"><div class="eyebrow">Раздел 01 · Проектная деятельность</div><h2>Что такое проект</h2>
-<p class="lead">Проект — это временное, уникальное мероприятие для создания определённого результата (продукта или услуги), имеющее чёткие сроки, ресурсы и ограничения.</p>
-<div class="callout"><b>Главная идея:</b> проект переводит существующее состояние в желаемое с помощью согласованных работ, ограниченных по времени и ресурсам.</div>
-<h3>Как возникают проекты</h3><div class="grid">
-<div class="tile"><b>Решение проблемы</b><p>Устранение узкого места, неэффективности или существующего вызова — например, внедрение системы автоматизации.</p></div>
-<div class="tile"><b>Использование возможности</b><p>Шанс опередить конкурентов, освоить новое направление или улучшить продукт.</p></div></div>
-<h3>Общие признаки проекта</h3><ol><li><b>Цель и результат</b> — заранее определено, чего необходимо достичь.</li><li><b>Ограничение по времени</b> — у проекта есть начало и завершение.</li><li><b>Изменения</b> — переход из текущего состояния в желаемое.</li><li><b>Неповторимость</b> — уникальность проекта в целом.</li><li><b>Ограниченность ресурсов</b> — трудовых, материальных и финансовых.</li><li><b>Комплексность</b> — множество взаимосвязанных работ и участников.</li><li><b>Разграничение</b> — определённые рамки предметной области.</li></ol>
-<h3>Классификация проектов</h3><table class="table"><tr><th>Основание</th><th>Варианты</th></tr><tr><td>Тип</td><td>Технический, организационный, экономический, социальный, смешанный</td></tr><tr><td>Класс</td><td>Монопроект, мультипроект, мегапроект</td></tr><tr><td>Масштаб</td><td>Мелкий, средний, крупный, очень крупный</td></tr><tr><td>Длительность</td><td>Краткосрочный, среднесрочный, долгосрочный</td></tr><tr><td>Сложность</td><td>Простой, сложный, очень сложный</td></tr><tr><td>Вид</td><td>Инновационный, организационный, научно-исследовательский, учебно-образовательный, смешанный</td></tr></table>
-<h3>Проектный треугольник</h3><p>Ключевые ограничения проекта связаны между собой: <b>сроки, стоимость и содержание (объём работ)</b>. Изменение одного параметра может повлиять на остальные. Нельзя бесконечно сокращать сроки или бюджет, не затрагивая объём и качество результата.</p>
-<h3>Жизненный цикл и этапы IT-проекта</h3><p>Жизненный цикл охватывает путь от возникновения идеи до завершения и сопровождения результата. В учебном материале приведена следующая последовательность:</p>
-<ol><li>Формирование требований.</li><li>Разработка концепции.</li><li>Техническое задание.</li><li>Эскизный проект.</li><li>Технический проект.</li><li>Рабочая документация.</li><li>Пусконаладочные работы.</li><li>Предварительные испытания.</li><li>Опытная эксплуатация.</li><li>Приёмочные испытания.</li><li>Гарантия и сопровождение.</li></ol>
-<h3>Участники проекта</h3><div class="grid"><div class="tile"><b>Заказчик</b><p>Определяет цели и принимает продукт проекта.</p></div><div class="tile"><b>Спонсор (куратор)</b><p>Обеспечивает ресурсами, административной и финансовой поддержкой.</p></div><div class="tile"><b>Руководитель проекта</b><p>Управляет проектом и отвечает за достижение целей и результатов.</p></div><div class="tile"><b>Команда</b><p>Выполняет работы проекта и отчитывается перед руководителем.</p></div><div class="tile"><b>Заинтересованные стороны</b><p>Лица и организации, которые влияют на проект, испытывают его влияние или считают себя затронутыми результатом.</p></div></div>
-<h3>Руководитель проекта и организационные структуры</h3><p>Руководитель управляет командой и изменениями, координирует работы и готовит отчётность. В материалах рассмотрены функциональная, слабая матричная, сбалансированная матричная, сильная матричная, проектная и комбинированная структуры. Они различаются распределением полномочий между функциональными руководителями и руководителем проекта.</p>
-<div class="callout"><b>Запомнить:</b> проект — временное и уникальное начинание; его ограничения образуют треугольник «сроки — стоимость — содержание», а успешное выполнение требует согласованной работы участников.</div></section>
+<main><div class="toolbar"><input class="search" id="search" placeholder="Поиск по урокам и определениям…"><button class="btn" id="reset">Сбросить прогресс</button></div>
 
-<section class="panel" id="strategy"><div class="eyebrow">Раздел 02 · Стратегия компании</div><h2>Стратегия компании и отбор проектов</h2>
-<p class="lead">Проекты помогают компании перейти от стратегических целей к конкретным изменениям и измеримым результатам.</p>
-<h3>Цели компании</h3><p>Цель — мысленный образ желаемого результата, на достижение которого направлены действия человека или организации. В материалах подчёркивается связь: миссия и цели компании → стратегия → выбор проектов → выполнение проектов → результаты.</p>
-<h3>Что такое проект в ИТ</h3><p>ИТ-проект — временное уникальное мероприятие, направленное на создание или внедрение продукта, услуги либо изменения с установленными сроками, ресурсами и ограничениями.</p>
-<div class="grid"><div class="tile"><b>Инновационный проект</b><p>Создание нового решения или технологии, например собственной нейросети для генерации 3D-моделей.</p></div><div class="tile"><b>Инвестиционный проект</b><p>Внедрение или приобретение готовых решений, например ERP-системы.</p></div><div class="tile"><b>Смешанный проект</b><p>Сочетает стандартные технологии и новую продуктовую или бизнес-идею.</p></div></div>
-<h3>Критерии отбора проектов</h3><ol><li><b>Стратегическое соответствие:</b> соответствие миссии и стратегии, синергия с портфелем, конкурентное преимущество.</li><li><b>Финансовая и коммерческая эффективность:</b> ROI, NPV, IRR, потенциал рынка и совокупная стоимость владения.</li><li><b>Техническая реализуемость:</b> доступность технологий, интеграция с существующими системами, масштабируемость и безопасность.</li><li><b>Риски и ограничения:</b> регуляторные риски, сроки выхода на рынок и организационная готовность.</li></ol>
-<p>Для экспертной оценки в презентации используется шкала от 1 до 5. Итоговая интерпретация: 4,0–5,0 — зелёная зона (утверждение); 3,0–3,99 — жёлтая зона (доработка); ниже 3,0 — красная зона (отклонение или перенос в бэклог).</p>
-<h3>Интегрированный подход</h3><p>Это согласование инициатив и проектов с целями бизнеса и объединение работ в единую систему управления. В материалах выделены:</p><ul><li>сквозная синхронизация проектов со стратегией;</li><li>балансировка портфеля по типам и горизонтам планирования;</li><li>комплексная оценка финансовых и кадровых ограничений;</li><li>технологическая совместимость и повторное использование общих решений;</li><li>регулярная переоценка и возможность закрытия потерявших актуальность проектов.</li></ul>
-<h3>Балансировка портфеля</h3><p>Портфель проектов — набор проектов, программ и других работ, объединённых для эффективного управления и достижения стратегических целей организации. Балансировка помогает учитывать коммерческую выгоду и технический риск.</p><table class="table"><tr><th>Категория матрицы</th><th>Смысл</th></tr><tr><td>Жемчуг</td><td>Высокая выгода, низкий риск.</td></tr><tr><td>Устрица</td><td>Высокая выгода, высокий риск.</td></tr><tr><td>Хлеб с маслом</td><td>Низкая выгода, низкий риск.</td></tr><tr><td>Белый слон</td><td>Низкая выгода, высокий риск.</td></tr></table>
-<div class="callout"><b>Запомнить:</b> отбор проектов должен опираться не только на привлекательность идеи, но и на её соответствие стратегии, экономическую ценность, реализуемость и риски.</div></section>
+<section class="panel active" id="lesson1"><div class="eyebrow">Урок 01 · Документирование</div><h2>Введение в документирование</h2>
+<p class="lead">Документирование — это создание и поддержание документов, которые фиксируют сведения о продукте, системе, проекте и правилах работы с ними. Документация помогает сохранять знания, передавать их между участниками и обеспечивать единое понимание продукта.</p>
+<h3>1. Подходы и принципы документирования</h3>
+<p>Документацию разрабатывают не ради самого текста, а для конкретной аудитории и практической задачи. До написания материала важно определить, кто будет читать документ, что читатель уже знает и какие действия должен выполнить после ознакомления.</p>
+<div class="grid"><div class="tile"><b>Целевая аудитория</b><p>Пользователь, администратор, разработчик или специалист сопровождения. Для каждой группы нужен свой уровень подробности.</p></div><div class="tile"><b>Уровень описания</b><p>Объём объяснений зависит от опыта читателя: новичку нужны пошаговые инструкции, специалисту — точные технические сведения.</p></div><div class="tile"><b>Манера общения</b><p>Стиль и логика изложения должны помогать воспринимать материал. Формулировки должны быть понятными и однозначными.</p></div><div class="tile"><b>Последовательность</b><p>Элементы программы и действия с ними описываются в логичном порядке, чтобы читатель мог повторить нужные операции.</p></div></div>
+<p>К основным требованиям к качественному тексту относятся точность, полнота, последовательность, единообразие терминов и соответствие уровню подготовки читателя. Иллюстрации и таблицы должны дополнять объяснение, а не дублировать его без необходимости.</p>
+<h3>2. Автоматизация документирования</h3>
+<p>Автоматизация разработки технической документации направлена на две основные цели: повышение управляемости жизненного цикла документации и снижение трудоёмкости и ресурсоёмкости процессов.</p>
+<ol><li><b>Разработка:</b> создание и редактирование содержания.</li><li><b>Публикация:</b> подготовка материалов к распространению в нужном формате.</li><li><b>Учёт и хранение:</b> организация версий и доступности документов.</li><li><b>Сопровождение:</b> актуализация документации при изменении продукта.</li><li><b>Обмен:</b> передача документов между подразделениями.</li><li><b>Передача:</b> предоставление документации заказчику и конечному пользователю.</li></ol>
+<p>Для подготовки документации могут использоваться текстовые редакторы, специализированные системы, средства структурированной публикации и wiki-разметка. Вспомогательные инструменты помогают создавать таблицы, графики, иллюстрации и снимки экрана.</p>
+<h3>3. Использование шаблонов в оформлении проектной документации</h3>
+<p>Шаблон задаёт заранее подготовленную структуру документа и правила оформления. Он позволяет не создавать каждый документ с нуля и поддерживать единый вид проектных материалов.</p>
+<div class="callout"><b>Что обычно задаёт шаблон:</b> состав разделов, оформление заголовков, стили текста, нумерацию, таблицы, подписи к рисункам и служебные поля.</div>
+<p>Шаблоны и стили помогают унифицировать документы. Если структура и оформление стандартизированы, читателю проще находить нужные сведения, а автору — поддерживать единообразие при обновлении материалов.</p>
+<h3>Принцип единого источника</h3>
+<p>Single source publishing — принцип управления содержимым, при котором один и тот же источник информации повторно используется в разных документах или форматах. Например, материалы могут публиковаться как PDF, HTML Help, WebHelp или документ Word. Это уменьшает дублирование и помогает синхронно обновлять содержание.</p>
+<div class="callout"><b>Главное:</b> документирование начинается с понимания аудитории и задачи. Автоматизация, шаблоны, стили и единый источник помогают управлять документацией на протяжении всего её жизненного цикла.</div></section>
 
-<section class="panel" id="cost"><div class="eyebrow">Раздел 03 · Стоимостная оценка проекта</div><h2>Сроки и стоимость проекта</h2>
-<p class="lead">Изменение сроков — признак разрыва между планом и фактической сложностью работ. Оптимизация должна повышать ценность проекта без необоснованной потери качества.</p>
-<h3>Причины изменения сроков</h3><div class="grid"><div class="tile"><b>Ошибки планирования</b><p>Планирование на 100% загрузки, неверная оценка задач, отсутствие временных буферов, многозадачность.</p></div><div class="tile"><b>Проблемы коммуникации</b><p>Непрозрачные статусы, размытые требования, отсутствие обратной связи, плохая синхронизация отделов.</p></div><div class="tile"><b>Изменения и зависимости</b><p>Новые требования заказчика, скрытые зависимости, проблемы интеграции и релизов.</p></div><div class="tile"><b>Непредвиденные события</b><p>Переключение ключевого специалиста, освоение новых технологий, недостаточный охват работ.</p></div></div>
-<h3>Последствия срыва сроков</h3><ul><li><b>Финансовые:</b> рост себестоимости, упущенная выгода, штрафы.</li><li><b>Стратегические:</b> потеря конкурентного преимущества и репутационный ущерб.</li><li><b>Внутрикомандные:</b> выгорание, демотивация и снижение качества.</li><li><b>Для отношений с заказчиком:</b> недоверие, конфликты и споры.</li></ul>
-<h3>Как ускорить выполнение проекта</h3><p>В учебной презентации рассматриваются привлечение дополнительных ресурсов и замена технологий готовыми решениями (сторонний сервис, библиотека, LCNC-инструменты). Отдельно показано перераспределение ресурсов с некритических задач на критический путь.</p>
-<h3>Оптимизация стоимости</h3><p><b>Оптимизация стоимости проекта</b> — непрерывное приведение затрат в соответствие с бизнес-целями для максимизации ценности (ROI) при минимально необходимых расходах без потери качества.</p>
-<ul><li>Инвентаризировать и классифицировать расходы.</li><li>Применять правило 80/20 к функциональности и выделять MVP.</li><li>Пересматривать ресурсную модель и распределять задачи по компетенциям и стоимости специалистов.</li><li>Устранять лишние процессы и автоматизировать рутинные операции.</li><li>Вести переговоры с поставщиками и подрядчиками.</li><li>Сопоставлять экономию с возможной потерей качества.</li></ul>
-<h3>Пример перераспределения ресурсов</h3><p>В материалах приведён пример: техническая настройка занимает 10 дней, часть подготовки визуалов можно передать сотруднику со свободной загрузкой. Перераспределение сокращает критическую задачу до 7 дней без увеличения фонда оплаты труда.</p>
-<div class="callout"><b>Ключевые выводы:</b> самая дешёвая оптимизация — на этапе планирования; готовые решения и автоматизация могут быть выгоднее разработки с нуля; человеческий ресурс гибок, но связан с рисками; у оптимизации есть предел, после которого страдает качество.</div></section>
+<section class="panel" id="lesson2"><div class="eyebrow">Урок 02 · Инструменты и оценка</div><h2>Help &amp; Manual, госконтракт и оценка проекта</h2>
+<h3>1. Help &amp; Manual в корпоративном документировании</h3>
+<p>Help &amp; Manual — специализированный инструмент для разработки справочной и технической документации. Он используется для подготовки структурированных материалов, которые затем можно публиковать в различных форматах.</p>
+<p>В корпоративной среде важно не только написать справку, но и обеспечить единый стиль, повторное использование фрагментов, поддержку версий и своевременное обновление информации при изменении программного продукта. При выборе инструмента учитывают сложность проекта, требования к выходным форматам, возможности совместной работы и трудоёмкость сопровождения.</p>
+<h3>2. Особенности разработки технической документации по госконтракту</h3>
+<p>При выполнении работ по государственному контракту документация связана с контрактными обязательствами и техническим заданием. Состав и содержание документов должны соответствовать установленным требованиям, а результат должен быть проверяемым и передаваемым заказчику.</p>
+<ul><li>Техническое задание определяет требования к результату и служит основанием для подготовки документации.</li><li>Состав документов и их содержание согласуются с контрактом и применимыми стандартами.</li><li>Формулировки требований должны позволять проверить их выполнение.</li><li>Документы подготавливаются и передаются в установленном порядке; важны согласование, фиксация версий и подтверждение приёмки.</li></ul>
+<div class="callout"><b>Связь документов:</b> контракт задаёт обязательства сторон, техническое задание раскрывает требования к продукту, а проектная и эксплуатационная документация помогает подтвердить и передать результат.</div>
+<h3>3. Стратегия компании и отбор проектов</h3>
+<p>Стратегия определяет долгосрочное направление развития компании. Проекты выбираются не изолированно: они должны помогать достигать целей бизнеса и конкурировать за ограниченные трудовые, материальные и финансовые ресурсы.</p>
+<p>Связь стратегии с проектами включает наличие стратегического плана, процесс определения приоритетов и интеграцию проектов в общий портфель. Это помогает сосредоточиться на интересах компании, эффективнее использовать ресурсы и улучшать коммуникацию между проектами и подразделениями.</p>
+<h4>Критерии отбора</h4>
+<table class="table"><tr><th>Критерий</th><th>Что оценивают</th></tr><tr><td>Стратегическое соответствие</td><td>Связь с миссией и стратегией, синергию с текущим портфелем, конкурентное преимущество.</td></tr><tr><td>Финансовая и коммерческая эффективность</td><td>ROI, NPV, IRR, потенциал рынка и совокупную стоимость владения ИТ-продуктом.</td></tr><tr><td>Техническая реализуемость</td><td>Доступность технологий, интеграцию с существующими системами, масштабируемость и безопасность.</td></tr><tr><td>Риски и ограничения</td><td>Регуляторные риски, время выхода на рынок и организационную готовность.</td></tr></table>
+<p>В учебном материале приведена экспертная шкала от 1 до 5: высокая оценка означает хорошее соответствие критериям, низкая — существенные ограничения. Итоговая оценка помогает принять решение об утверждении, доработке или отклонении проекта.</p>
+<h3>4. Оценка временных и денежных затрат по проекту</h3>
+<p>Оценка проекта должна учитывать продолжительность работ, необходимые ресурсы и бюджет. Изменение сроков часто показывает, что фактическая сложность или загрузка команды отличается от первоначальных предположений.</p>
+<div class="grid"><div class="tile"><b>Временная оценка</b><p>Определение длительности работ, последовательности, зависимостей и временных резервов.</p></div><div class="tile"><b>Денежная оценка</b><p>Расчёт затрат на труд, материалы, услуги, оборудование и другие необходимые ресурсы.</p></div></div>
+<p>На сроки влияют ошибки оценки, планирование без резервов, многозадачность, размытые требования, отсутствие обратной связи, скрытые зависимости и изменения со стороны заказчика. Рост продолжительности может привести к увеличению себестоимости, упущенной выгоде и штрафным санкциям.</p>
+<div class="callout"><b>Главное:</b> проект должен быть стратегически оправдан, технически реализуем и обеспечен реалистичной оценкой сроков и затрат.</div></section>
 
-<section class="panel" id="testing"><div class="eyebrow">Раздел 04 · Сдача продукта заказчику</div><h2>Программа и методика испытаний (ПМИ)</h2>
-<p class="lead">ПМИ — документ, который описывает, что и каким образом проверяется при испытаниях продукта или подсистемы перед сдачей заказчику.</p>
-<h3>На что опирается ПМИ</h3><p>В презентации указаны контракт, техническое задание и нормативные документы, в том числе ГОСТ Р 59795–2021 «Автоматизированные системы. Требования к содержанию документов».</p>
-<h3>Основные разделы и элементы</h3><ol><li>Комплектность подсистемы.</li><li>Перечень этапов испытаний и проверок.</li><li>Критерии приёмки подсистемы и её частей.</li><li>Последовательность проведения проверки.</li><li>Требования по испытаниям программных средств.</li><li>Материально-техническое обеспечение испытаний.</li><li>Термины и определения.</li></ol>
-<h3>Таблица маппинга требований</h3><p>Маппинг связывает пункты технического задания с методиками проверки. Он позволяет показать, каким испытанием подтверждается выполнение конкретного требования, и не потерять требования при проверке.</p>
-<h3>Методика в приложении</h3><p>В материалах показаны такие поля методики, как наименование, требование ТЗ, проверяемая функция, предусловия и дополнительная информация. В результате проверки фиксируется, выполнение какой функции подтверждено.</p>
-<div class="callout"><b>Запомнить:</b> у каждого проверяемого требования должна быть понятная связь с конкретной проверкой и критерием приёмки.</div></section>
+<section class="panel" id="lesson3"><div class="eyebrow">Урок 03 · Испытания и проектная деятельность</div><h2>ПМИ, сетевое планирование и ИТ-проекты</h2>
+<h3>1. Программа и методика испытаний как один из основных документов</h3>
+<p>Программа и методика испытаний (ПМИ) — документ, который определяет, что именно проверяется, в какой последовательности проводятся испытания, какие средства используются и по каким критериям оценивается результат. ПМИ помогает объективно подтвердить соответствие продукта требованиям перед сдачей заказчику.</p>
+<p>В материалах указано, что ПМИ регламентируется контрактом, техническим заданием, ГОСТ Р 59795–2021 «Автоматизированные системы. Требования к содержанию документов» и ГОСТ Р 59792–2021 «Автоматизированные системы. Виды испытаний автоматизированных систем».</p>
+<h4>На что обращают внимание при подготовке ПМИ</h4>
+<ul><li>Перечень этапов испытаний и проверок.</li><li>Условия и порядок проведения испытаний.</li><li>Материально-техническое обеспечение.</li><li>Проверяемые требования и ожидаемые результаты.</li><li>Критерии оценки и оформление результатов.</li></ul>
+<p>Связь требований с проверками позволяет проследить, каким способом подтверждается выполнение каждого пункта технического задания. Испытания должны быть воспроизводимыми: другой специалист при тех же условиях должен получить сопоставимый результат.</p>
+<h3>2. Сетевое планирование проектов</h3>
+<p>Сетевое планирование описывает проект как систему взаимосвязанных работ. Оно показывает, какие задачи выполняются последовательно, какие могут идти параллельно и какие зависимости определяют общую продолжительность проекта.</p>
+<ul><li><b>Работа</b> — действие, требующее времени и ресурсов.</li><li><b>Зависимость</b> — отношение порядка между работами.</li><li><b>Сетевой график</b> — схема связей и последовательности выполнения работ.</li><li><b>Критический путь</b> — самая длинная по длительности цепочка зависимых работ; задержка на нём сдвигает срок завершения проекта.</li><li><b>Резерв времени</b> — допустимая задержка некритической работы, не влияющая на общий срок в пределах имеющегося резерва.</li></ul>
+<p>Сетевой график позволяет оценить влияние задержки отдельной стадии, определить временные резервы и понять, какие работы необходимо ускорить для сокращения срока проекта.</p>
+<h3>3. Введение в проектную деятельность</h3>
+<p>Проект — временное предприятие, предназначенное для создания уникального продукта, услуги или результата. Он имеет конкретную цель, начало и завершение, ограничен сроками, бюджетом и доступными ресурсами.</p>
+<h4>Общие признаки проекта</h4>
+<ol><li>Наличие цели и ожидаемого результата.</li><li>Ограничение по времени.</li><li>Изменение существующего состояния.</li><li>Неповторимость результата или сочетания условий.</li><li>Ограниченность ресурсов.</li><li>Комплексность и наличие взаимосвязанных участников и работ.</li><li>Определённые границы предметной области.</li></ol>
+<p>Проекты классифицируют по типу (технические, организационные, экономические, социальные и смешанные), классу (монопроекты, мультипроекты, мегапроекты), масштабу, длительности и сложности.</p>
+<h3>4. ИТ-проекты в госсекторе</h3>
+<p>ИТ-проекты в государственном секторе связаны с созданием и внедрением информационных систем для органов власти и государственных организаций. В учебном примере рассматриваются решения для управления закупками и государственными финансами, а также централизованные проекты для региональных органов власти.</p>
+<p>Для таких проектов особенно важны формализованные требования, соблюдение контрактных условий, документирование результатов, испытания и приёмка. Проект должен не просто создать программный продукт, но и обеспечить его соответствие задачам государственного заказчика.</p>
+<h3>5. Планирование сценариев на случай непредвиденных обстоятельств</h3>
+<p>Планирование непредвиденных обстоятельств связано с предварительным анализом событий, которые могут нарушить сроки, бюджет или выполнение требований. К таким ситуациям относятся изменение требований заказчика, недоступность ключевого специалиста, задержки поставок, технические сложности и проблемы интеграции.</p>
+<p>Для подготовки сценариев определяют возможное событие, оценивают вероятность и последствия, заранее выбирают действия команды и ответственных лиц. В плане учитывают резерв времени и ресурсов, альтернативные способы выполнения работ и порядок информирования заинтересованных сторон.</p>
+<div class="callout"><b>Главное:</b> ПМИ подтверждает соответствие продукта требованиям, сетевой график помогает управлять последовательностью работ, а планирование сценариев снижает последствия неопределённости.</div></section>
 
-<section class="panel" id="docs"><div class="eyebrow">Раздел 05 · Документирование</div><h2>Документы, стандарты и техническое письмо</h2>
-<h3>Документ и его функции</h3><p><b>Документ</b> — материальный объект, содержащий информацию в зафиксированном виде. Его важнейшие функции: закрепление, сохранение и передача информации.</p>
-<h3>Свойства документированной информации</h3><p>Релевантность, ценность, полнота, полезность, достоверность, новизна, своевременность, доступность, защищённость, эргономичность и адекватность.</p>
-<h3>Документирование</h3><p>Документирование — процесс создания и оформления документа с использованием методов, способов и средств фиксации информации. По государственному стандарту это запись информации на различных носителях по установленным правилам.</p><div class="grid"><div class="tile"><b>Метод</b><p>Приём или совокупность приёмов фиксации информации с помощью знаковых систем.</p></div><div class="tile"><b>Средство</b><p>Предмет, оборудование или инструмент, используемые для создания документа.</p></div><div class="tile"><b>Способ</b><p>Действие или совокупность действий при записи информации на носитель.</p></div><div class="tile"><b>Формы</b><p>Текстовая, техническая, стенографическая, фото-, кино-, видео-, фоно- и компьютерная документация.</p></div></div>
-<h3>Документация на программное обеспечение</h3><ul><li><b>Архитектурная/проектная:</b> обзор ПО, среды и принципов создания.</li><li><b>Техническая:</b> описание кода, алгоритмов и интерфейсов.</li><li><b>Пользовательская/эксплуатационная:</b> инструкции для пользователей, администраторов и персонала.</li><li><b>Маркетинговая:</b> рекламная информация о продукте.</li></ul>
-<h3>Технический писатель</h3><p>Специалист, который изучает технически сложный продукт и объясняет его работу понятным языком. Он готовит инструкции, технические задания, описания алгоритмов, поддерживает документацию в актуальном состоянии, редактирует и систематизирует материалы.</p>
-<h3>Требования к стилю документа</h3><div class="grid"><div class="tile"><b>Структурированность</b><p>Разделы, подразделы, абзацы, таблицы и иллюстрации располагаются логично.</p></div><div class="tile"><b>Строгость</b><p>Нейтральный стиль, корректная терминология и необходимая конкретность.</p></div><div class="tile"><b>Детальность</b><p>Точная идентификация элементов и пошаговое описание сложных действий.</p></div><div class="tile"><b>Единообразие</b><p>Единые термины, обозначения, оформление и правила по всему документу.</p></div><div class="tile"><b>Однозначность</b><p>Формулировки не должны допускать разных толкований.</p></div><div class="tile"><b>Лаконичность</b><p>Только нужная информация, без повторов и отступлений от темы.</p></div></div>
-<h3>Стандартизация и ГОСТ</h3><p>Стандартизация упорядочивает требования к продукции, услугам и документации. В материалах рассмотрены серии стандартов: ГОСТ 19 — Единая система программной документации; ГОСТ 34 — комплекс стандартов на автоматизированные системы; ГОСТ 2 — Единая система конструкторской документации.</p>
-<h3>Структура технического документа</h3><ol><li><b>Титульная часть:</b> лист утверждения и титульный лист.</li><li><b>Информационная часть:</b> аннотация и содержание.</li><li><b>Основная часть:</b> текст, приложения, термины, сокращения, перечни рисунков, таблиц и ссылочных документов.</li><li><b>Регистрация изменений:</b> лист регистрации изменений.</li></ol>
-<p>В учебной презентации среди параметров оформления названы шрифты Times New Roman или Arial размером 14 или 12 и полуторный межстрочный интервал. Заголовки разделов нумеруются арабскими цифрами без точки.</p>
-<h3>Подходы к подготовке документации</h3><p>Принцип единого источника (single source publishing) предполагает повторное использование одного источника содержимого для разных документов и форматов. Набор стилей помогает единообразно оформлять абзацы, таблицы, списки и символы.</p>
-<div class="callout"><b>Запомнить:</b> качественный технический документ должен быть структурированным, точным, подробным в нужной мере, единообразным и понятным целевой аудитории.</div></section>
+<section class="panel" id="lesson4"><div class="eyebrow">Урок 04 · Планирование содержания и сроков</div><h2>Содержание проекта и расписание проекта</h2>
+<h3>1. Содержание проекта</h3>
+<p>Содержание проекта определяет, какие работы необходимо выполнить и какой результат должен быть получен. Оно устанавливает границы проекта: что входит в работу команды, а что не относится к проекту.</p>
+<p>Управление содержанием помогает не допускать бесконтрольного расширения объёма работ. Требования заказчика необходимо фиксировать, анализировать и согласовывать. Если появляется новое требование, оценивают его влияние на сроки, стоимость, ресурсы и качество результата.</p>
+<h4>Что важно определить</h4><ul><li>цели и ожидаемые результаты проекта;</li><li>требования к продукту и критерии приёмки;</li><li>перечень работ, необходимых для получения результата;</li><li>границы проекта и исключения;</li><li>ответственных за выполнение и согласование изменений.</li></ul>
+<h3>2. Декомпозиция работ</h3>
+<p>Для планирования большой объём проекта разделяют на более мелкие и управляемые элементы. Декомпозиция позволяет оценить трудоёмкость отдельных частей, назначить исполнителей и контролировать выполнение.</p>
+<p>Результатом становится структурированный перечень работ, который можно использовать для построения расписания и оценки ресурсов. Важно, чтобы декомпозиция охватывала весь согласованный объём проекта и не включала посторонние задачи.</p>
+<h3>3. Расписание проекта</h3>
+<p>Расписание показывает, когда и в какой последовательности выполняются работы. Оно строится с учётом длительности задач, логических зависимостей, доступности исполнителей и ограничений по срокам.</p>
+<table class="table"><tr><th>Элемент расписания</th><th>Назначение</th></tr><tr><td>Работа</td><td>Конкретная задача, которую необходимо выполнить.</td></tr><tr><td>Длительность</td><td>Оценка времени, необходимого для выполнения работы.</td></tr><tr><td>Зависимость</td><td>Определяет, какие задачи должны завершиться до начала других.</td></tr><tr><td>Веха</td><td>Значимое событие или контрольная точка проекта.</td></tr><tr><td>Резерв</td><td>Временной запас, позволяющий учитывать допустимые отклонения.</td></tr></table>
+<h3>4. Связь содержания и расписания</h3>
+<p>Содержание отвечает на вопрос «что нужно сделать?», а расписание — «когда и в какой последовательности это будет сделано?». Если меняется объём работ, необходимо пересмотреть оценку длительности, загрузку ресурсов и бюджет.</p>
+<div class="callout"><b>Пример логики:</b> сначала фиксируют результат и состав работ, затем оценивают длительность каждой задачи, устанавливают зависимости, назначают ресурсы и формируют календарный план.</div>
+<div class="callout"><b>Главное:</b> расписание должно строиться на согласованном содержании проекта. Нельзя достоверно оценить сроки, пока не определено, какие работы предстоит выполнить.</div></section>
 
-<section class="panel" id="automation"><div class="eyebrow">Раздел 06 · Инструменты</div><h2>Автоматизация разработки технической документации</h2>
-<p class="lead">Автоматизация нужна для повышения управляемости жизненного цикла документации и снижения трудоёмкости и ресурсоёмкости процессов.</p>
-<h3>Жизненный цикл технической документации</h3><ol><li>Разработка.</li><li>Публикация.</li><li>Учёт и хранение.</li><li>Сопровождение и актуализация.</li><li>Обмен между подразделениями.</li><li>Передача заказчику и конечному пользователю.</li></ol>
-<h3>Средства разработки документации</h3><table class="table"><tr><th>Средство</th><th>Назначение / особенности по материалам</th></tr><tr><td>MS Word</td><td>Текстовый процессор для создания, просмотра и редактирования документов.</td></tr><tr><td>Help & Manual</td><td>Инструмент разработки справочной документации; в презентации отмечено ручное оформление и сложности при смене стиля.</td></tr><tr><td>Google Docs</td><td>Совместная работа с документами; отмечены ограничения форматирования.</td></tr><tr><td>DocBook, DITA</td><td>Технологии публикации структурированной документации; требуют освоения.</td></tr><tr><td>Wiki-разметки</td><td>Разметка для создания и публикации документации.</td></tr></table>
-<h3>Вспомогательные инструменты</h3><ul><li><b>Таблицы и графики:</b> Excel и Google Таблицы.</li><li><b>Растровые редакторы:</b> Photoshop, Corel PHOTO-PAINT, GIMP и другие.</li><li><b>Векторные редакторы:</b> Illustrator, CorelDRAW.</li><li><b>Скриншоты:</b> LightShot, PicPick, HyperSnap.</li></ul>
-<h3>Плюсы автоматизации</h3><ul><li>Сокращение времени обработки документов.</li><li>Уменьшение риска ошибок.</li><li>Повышение управляемости и повторного использования материалов.</li></ul>
-<div class="callout"><b>Запомнить:</b> автоматизация охватывает не только написание текста, но и публикацию, хранение, сопровождение и передачу документации.</div></section>
+<section class="panel" id="lesson5"><div class="eyebrow">Урок 05 · Продвижение ИТ-продуктов</div><h2>Маркетинг в ИТ: цели, стратегии и инструменты</h2>
+<h3>1. Что такое маркетинг в ИТ</h3>
+<p>Маркетинг в ИТ — деятельность, направленная на изучение потребностей аудитории, формирование ценности цифрового продукта и его продвижение на рынке. Он помогает понять, кому нужен продукт, какую проблему он решает и почему пользователь должен выбрать именно его.</p>
+<h3>2. Цели маркетинга</h3><div class="grid"><div class="tile"><b>Изучение рынка</b><p>Понять потребности пользователей, конкурентов, тенденции и возможности рынка.</p></div><div class="tile"><b>Позиционирование</b><p>Сформировать понятное представление о продукте и его отличиях.</p></div><div class="tile"><b>Привлечение аудитории</b><p>Найти потенциальных клиентов и заинтересовать их предложением.</p></div><div class="tile"><b>Удержание пользователей</b><p>Поддерживать удовлетворённость, лояльность и повторное использование продукта.</p></div></div>
+<h3>3. Маркетинговая стратегия</h3>
+<p>Стратегия определяет, на какую аудиторию ориентирован продукт, какую ценность он предлагает и каким образом компания будет взаимодействовать с рынком. При разработке стратегии изучают целевые сегменты, потребности пользователей, конкурентную среду и преимущества продукта.</p>
+<h4>Основные направления работы</h4><ul><li><b>Сегментация:</b> разделение аудитории на группы со схожими потребностями.</li><li><b>Выбор целевой аудитории:</b> определение групп, для которых продукт наиболее полезен.</li><li><b>Позиционирование:</b> формулировка места продукта на рынке и его отличий от альтернатив.</li><li><b>Ценностное предложение:</b> объяснение проблемы пользователя и пользы продукта.</li></ul>
+<h3>4. Инструменты маркетинга в ИТ</h3>
+<table class="table"><tr><th>Инструмент</th><th>Для чего используется</th></tr><tr><td>Контент-маркетинг</td><td>Статьи, инструкции, обзоры и полезные материалы для привлечения аудитории.</td></tr><tr><td>SEO</td><td>Повышение видимости сайта и страниц продукта в поисковых системах.</td></tr><tr><td>Контекстная и таргетированная реклама</td><td>Привлечение аудитории по запросам, интересам и другим параметрам.</td></tr><tr><td>Email-маркетинг</td><td>Информирование пользователей, работа с интересом и удержание аудитории.</td></tr><tr><td>Социальные сети</td><td>Коммуникация с аудиторией, публикация новостей и продвижение продукта.</td></tr><tr><td>Аналитика</td><td>Оценка посещаемости, конверсий, стоимости привлечения и поведения пользователей.</td></tr></table>
+<h3>5. Оценка эффективности</h3>
+<p>Маркетинговые действия оценивают по измеримым показателям: количеству привлечённых пользователей, конверсии, стоимости привлечения клиента, удержанию и активности аудитории. Выбор показателей зависит от цели кампании и этапа развития продукта.</p>
+<div class="callout"><b>Главное:</b> маркетинг в ИТ связывает продукт с потребностями аудитории. Он включает исследование рынка, выбор целевых пользователей, позиционирование, продвижение и анализ результатов.</div></section>
 
-<section class="panel" id="presentation"><div class="eyebrow">Раздел 07 · Публичное выступление</div><h2>Как подготовить выступление с презентацией</h2>
-<p class="lead">Хорошая презентация опирается на три составляющие: содержание, дизайн и выступление. Слайды должны поддерживать речь, а не заменять её.</p>
-<h3>С чего начать</h3><ol><li>Определить цель выступления.</li><li>Понять формат: онлайн или офлайн.</li><li>Уточнить отведённое время.</li><li>Изучить аудиторию: уровень подготовки и ожидания.</li><li>Для офлайн-выступления проверить экран, его размер и расположение в зале.</li></ol>
-<h3>Структура выступления</h3><p>В презентации предложены модели «Ситуация — Проблема — Решение» и «Ситуация — Возможность — Решение». Сначала описывается текущее положение, затем проблема или возможность, после чего предлагается решение и приводятся конкретные примеры.</p>
-<p>Стандартные слайды: титульный с темой, краткая информация о спикере, содержание, разделительные слайды для большой презентации и контактные данные.</p>
-<h3>Подготовка слайдов</h3><ul><li>На слайде должно быть не то же самое, что произносит спикер: визуальный ряд дополняет речь.</li><li>Слайды помогают выделить главное, объяснить сложное, показать данные и ориентировать аудиторию.</li><li>Использовать читаемый шрифт, достаточный размер и хороший контраст.</li><li>Оставлять свободное пространство и избегать лишних украшений.</li><li>Сохранять единый стиль иллюстраций, пиктограмм и графиков.</li><li>Проверять контраст с учётом проектора и экрана.</li></ul>
-<h3>Расчёт времени и подготовка</h3><p>Количество слайдов и глубина раскрытия темы должны соответствовать времени выступления. Важные основные слайды следует отделять от дополнительных: подробных расчётов, дополнительных графиков, результатов отдельных экспериментов, исходных данных и альтернативных вариантов.</p>
-<h3>Репетиция и поведение</h3><ul><li>По возможности заранее посетить место выступления.</li><li>Проверить переключение слайдов и тип микрофона.</li><li>Продумать, где стоять и в какой руке держать микрофон и кликер.</li><li>Не поворачиваться спиной к аудитории.</li><li>Если время заканчивается, перейти к выводам, пролистав второстепенные слайды; не ускорять речь.</li></ul>
-<div class="callout"><b>Запомнить:</b> выступление должно быть подготовлено под конкретную аудиторию, цель, формат и временной регламент. Слайды служат визуальной опорой для рассказа.</div></section>
+<section class="panel" id="lesson6"><div class="eyebrow">Урок 06 · Комплексное управление</div><h2>Календарное планирование, ресурсы, затраты и управление проектом</h2>
+<h3>1. Календарное планирование ресурсов и затрат</h3>
+<p>Календарное планирование связывает работы проекта с конкретными датами и доступными ресурсами. План должен показывать, кто и когда выполняет задачу, какие ресурсы потребуются и в какой момент возникнут расходы.</p>
+<ul><li>составить перечень работ и определить их длительность;</li><li>установить зависимости и последовательность выполнения;</li><li>назначить исполнителей и проверить их доступность;</li><li>распределить материальные и финансовые ресурсы;</li><li>сопоставить календарный график с бюджетом.</li></ul>
+<p>Учёт ресурсов делает сроки реалистичнее, помогает выявлять конфликты загрузки, прогнозировать денежные потоки и сравнивать плановые показатели с фактическими.</p>
+<h3>2. Уменьшение продолжительности проекта или его стоимости</h3>
+<p>Сокращение сроков и снижение стоимости — разные управленческие задачи. Ускорение работ часто требует дополнительных расходов, а уменьшение бюджета может увеличить длительность или потребовать пересмотра объёма работ.</p>
+<div class="grid"><div class="tile"><b>Сжатие сроков</b><p>Добавление ресурсов на критический путь. Срок уменьшается, но стоимость обычно растёт.</p></div><div class="tile"><b>Параллельное выполнение</b><p>Запуск последовательных задач одновременно. Может ускорить проект, но увеличивает риски переделок.</p></div><div class="tile"><b>Перераспределение ресурсов</b><p>Переброска специалистов с некритических задач на критические, использование внутренних резервов и выравнивание нагрузки.</p></div><div class="tile"><b>Оптимизация затрат</b><p>Автоматизация рутинных процессов, использование готовых решений и сокращение простоев специалистов.</p></div></div>
+<p>В материалах рассматривается показатель «наклон стоимости» — стоимость сокращения длительности конкретной работы на одну единицу времени:</p>
+<div class="callout"><b>Наклон стоимости = (стоимость ускоренного выполнения − обычная стоимость) / (обычная длительность − сокращённая длительность).</b><br>Он показывает, сколько дополнительных денег требуется для экономии одного дня или другой единицы времени.</div>
+<p>При необходимости сократить общий срок сначала определяют критический путь, затем сравнивают стоимость ускорения его работ и выбирают наиболее экономичный вариант. Ускорение некритических задач само по себе не сокращает длительность всего проекта.</p>
+<h3>3. Коммуникации проекта</h3>
+<p>Коммуникации обеспечивают обмен актуальной информацией между заказчиком, руководителем, командой и другими заинтересованными сторонами. Важно заранее определить, кто, кому, когда и в каком виде передаёт сведения.</p>
+<ul><li>регулярно сообщать о статусе и отклонениях;</li><li>фиксировать решения и изменения требований;</li><li>своевременно передавать информацию между подразделениями;</li><li>определять ответственных за согласование и информирование.</li></ul>
+<h3>4. Риски проектов</h3>
+<p>Риск — неопределённое событие, которое может повлиять на цели проекта. Риски выявляют заранее, оценивают по вероятности и возможным последствиям, после чего планируют меры реагирования.</p>
+<p>Примеры проектных рисков: недоступность ключевого специалиста, задержка поставки, изменение требований, техническая несовместимость, превышение бюджета и срыв сроков. Реагирование может включать предотвращение риска, снижение вероятности или последствий, передачу риска либо подготовку резервного сценария.</p>
+<h3>5. Мониторинг проекта</h3>
+<p>Мониторинг — регулярное наблюдение за ходом проекта и сопоставление фактических показателей с планом. Контролируют сроки, затраты, выполнение работ, использование ресурсов, качество и риски. Отклонения важно выявлять своевременно, чтобы успеть скорректировать план.</p>
+<h3>6. Закрытие проекта</h3>
+<p>Закрытие означает формальное завершение работ и передачу результата. На этом этапе подтверждают выполнение требований, проводят приёмку, оформляют необходимые документы, закрывают обязательства и фиксируют итоги проекта.</p>
+<ul><li>проверка достижения целей и выполнения содержания;</li><li>приёмка и передача результата заказчику;</li><li>завершение договорных и финансовых обязательств;</li><li>передача продукта на сопровождение, если это предусмотрено;</li><li>сохранение документации и выводов по итогам проекта.</li></ul>
+<div class="callout"><b>Главное:</b> календарный план связывает сроки, ресурсы и затраты. Управление проектом требует постоянной коммуникации, работы с рисками, мониторинга отклонений и формального закрытия.</div></section>
 
-<section class="panel" id="cards"><div class="eyebrow">Повторение</div><h2>Карточки: вопрос → ответ</h2><p class="lead">Нажми на карточку, чтобы увидеть ответ. Используй их для быстрого повторения терминов.</p><div id="flashcards"></div><button class="btn primary" id="nextcard">Следующая карточка</button></section>
-<section class="panel" id="quiz"><div class="eyebrow">Самопроверка</div><h2>Мини-тест по курсу</h2><p class="lead">Выбери один правильный ответ в каждом вопросе и проверь результат.</p><div id="quizbox"></div><button class="btn primary" id="checkquiz">Проверить ответы</button><div class="result" id="quizresult"></div></section>
+<section class="panel" id="lesson7"><div class="eyebrow">Урок 07 · Контроль, команда и презентация</div><h2>Измерение хода работ, надзор и проектная команда</h2>
+<h3>1. Измерение и оценка хода работ</h3>
+<p>Измерение хода работ позволяет понять, насколько фактическое выполнение соответствует плану. Для оценки используют заранее определённые показатели: выполнение задач, соблюдение сроков, расход бюджета, качество результата и достижение контрольных точек.</p>
+<p>Важно оценивать не только процент готовности, но и подтверждённый результат. Статус «почти готово» сам по себе не показывает, выполнены ли критерии приёмки и можно ли передавать результат дальше.</p>
+<h3>2. Надзор за проектом</h3>
+<p>Надзор предполагает контроль выполнения работ и соблюдения установленных требований. Руководитель проекта отслеживает отклонения от плана, организует подготовку отчётов, управляет изменениями и обеспечивает взаимодействие участников.</p>
+<p>К основным функциям руководителя проекта относятся управление командой и изменениями, организация разработки и выполнения планов, мониторинг исполнения, оценка и прогнозирование отклонений, технологическая и управленческая интеграция, а также организация получения и передачи продукта заказчику.</p>
+<h3>3. Проектная команда: этапы развития</h3>
+<p>Команда проходит этапы становления: знакомство и ориентация, возникновение разногласий, выработка общих правил, эффективная совместная работа и завершение взаимодействия после выполнения задачи. Руководителю важно учитывать, что на разных этапах команде требуются разные формы поддержки и координации.</p>
+<h3>4. Роли участников проекта</h3>
+<table class="table"><tr><th>Участник</th><th>Роль</th></tr><tr><td>Заказчик</td><td>Формулирует потребность, определяет требования и принимает результат.</td></tr><tr><td>Спонсор / куратор</td><td>Обеспечивает поддержку проекта и содействует выделению ресурсов.</td></tr><tr><td>Руководитель проекта</td><td>Координирует работы, команду, сроки, ресурсы, изменения и отчётность.</td></tr><tr><td>Команда проекта</td><td>Выполняет запланированные работы и создаёт результат.</td></tr><tr><td>Заинтересованные стороны</td><td>Влияют на проект, испытывают его влияние или заинтересованы в результате.</td></tr></table>
+<h3>5. Как подготовить выступление с презентацией</h3>
+<p>Подготовка начинается с определения цели выступления и аудитории. Необходимо учитывать формат (онлайн или офлайн), уровень подготовки слушателей и отведённое время.</p>
+<h4>Подготовка содержания</h4><ol><li>Сформулировать цель и основную мысль выступления.</li><li>Определить структуру рассказа и последовательность аргументов.</li><li>Выделить главную информацию и убрать второстепенные подробности.</li><li>Подобрать примеры, данные и иллюстрации.</li><li>Сформулировать выводы и завершение.</li></ol>
+<h4>Оформление слайдов</h4><ul><li>Слайды дополняют речь, а не полностью повторяют её.</li><li>Использовать читаемый шрифт и достаточный контраст.</li><li>Сохранять единый стиль изображений, графиков и пиктограмм.</li><li>Оставлять свободное пространство и не перегружать слайды текстом.</li><li>Проверять, как презентация выглядит на экране или проекторе.</li></ul>
+<h4>Репетиция и выступление</h4><p>Перед выступлением нужно проверить оборудование, переключение слайдов и микрофон, продумать расположение в аудитории и несколько раз проговорить доклад с учётом времени. Во время выступления важно поддерживать контакт с аудиторией, не читать весь текст со слайдов и завершить рассказ выводами.</p>
+<div class="callout"><b>Главное:</b> контроль проекта основан на измеримых показателях и регулярном надзоре. Результат зависит от слаженной команды, понятного распределения ролей и грамотной коммуникации с аудиторией при защите проекта.</div></section>
+
+<section class="panel" id="cards"><div class="eyebrow">Повторение · 7 уроков</div><h2>Карточки по урокам</h2><p class="lead">Выбери урок и нажми на карточку, чтобы увидеть ответ.</p><div id="cardfilter"></div><div id="flashcards"></div><button class="btn primary" id="nextcard">Следующая карточка</button></section>
+<section class="panel" id="quiz"><div class="eyebrow">Самопроверка</div><h2>Тест по семи урокам</h2><p class="lead">Вопросы распределены по темам курса. Выбери один ответ в каждом вопросе.</p><div id="quizbox"></div><button class="btn primary" id="checkquiz">Проверить ответы</button><div class="result" id="quizresult"></div></section>
 </main></div>
-<footer>Конспекты составлены по двум загруженным учебным материалам. Формулировки сокращены для повторения; для подготовки к сдаче сверяйся с исходными презентациями.</footer>
+<footer>Структура сайта приведена в соответствие с программой из семи уроков. Конспекты подготовлены по учебным материалам курса; отдельные темы, для которых в материалах не обнаружено подробного раскрытия, изложены как краткие ориентиры для повторения.</footer>
 <script>
-const pages=[...document.querySelectorAll('.panel')], nav=[...document.querySelectorAll('nav button[data-page]')];
-const done=new Set(JSON.parse(localStorage.getItem('opd-done')||'[]'));
-function updateProgress(){document.getElementById('progress').textContent=`Изучено: ${done.size} из 7`}
-function show(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(['intro','strategy','cost','testing','docs','automation','presentation'].includes(id)){done.add(id);localStorage.setItem('opd-done',JSON.stringify([...done]));updateProgress()}window.scrollTo({top:0,behavior:'smooth'})}
+const pageIds=['lesson1','lesson2','lesson3','lesson4','lesson5','lesson6','lesson7'];
+const pages=[...document.querySelectorAll('.panel')],nav=[...document.querySelectorAll('nav button[data-page]')];
+const done=new Set(JSON.parse(localStorage.getItem('opd-done-v2')||'[]'));
+function updateProgress(){document.getElementById('progress').textContent='Изучено: '+done.size+' из 7'}
+function show(id){pages.forEach(p=>p.classList.toggle('active',p.id===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(pageIds.includes(id)){done.add(id);localStorage.setItem('opd-done-v2',JSON.stringify([...done]));updateProgress()}window.scrollTo({top:0,behavior:'smooth'})}
 nav.forEach(b=>b.addEventListener('click',()=>show(b.dataset.page)));
-document.getElementById('reset').onclick=()=>{done.clear();localStorage.removeItem('opd-done');updateProgress()};
+document.getElementById('reset').onclick=()=>{done.clear();localStorage.removeItem('opd-done-v2');updateProgress()};
 const cards=[
-['Что такое проект?','Временное, уникальное мероприятие для создания определённого результата с чёткими сроками, ресурсами и ограничениями.'],
-['Какие три параметра образуют проектный треугольник?','Сроки, стоимость и содержание (объём работ).'],
-['Назови основные признаки проекта.','Цель, ограничение по времени, изменения, неповторимость, ограниченность ресурсов, комплексность и разграничение.'],
-['Кто такой заказчик проекта?','Лицо или группа лиц, определяющие цели и принимающие продукт проекта.'],
-['Кто такой спонсор проекта?','Лицо, обеспечивающее проект ресурсами и административной, финансовой и иной поддержкой.'],
-['Что такое портфель проектов?','Набор проектов, программ и других работ, объединённых для эффективного управления и достижения стратегических целей.'],
-['Какие критерии используются при отборе проектов?','Стратегическое соответствие, финансовая и коммерческая эффективность, техническая реализуемость, риски и ограничения.'],
-['Что означает ROI?','Показатель возврата инвестиций; в материалах он упоминается как метрика финансовой эффективности.'],
-['Что такое ПМИ?','Программа и методика испытаний — документ, описывающий этапы, проверки и критерии приёмки продукта.'],
-['Что такое маппинг требований?','Связь пунктов технического задания с методиками проверки, подтверждающая выполнение требований.'],
-['Назови основные функции документа.','Закрепление, сохранение и передача информации.'],
-['Что такое single source publishing?','Принцип единого источника: повторное использование одного содержимого в разных документах или форматах.'],
-['Какие основные типы документации на ПО выделены в материалах?','Архитектурная/проектная, техническая, пользовательская/эксплуатационная и маркетинговая.'],
-['На какие три составляющие опирается хорошая презентация?','Содержание, дизайн и выступление.'],
-['Для чего нужны слайды?','Поддерживают речь, делают сложное понятнее, выделяют главное и помогают аудитории ориентироваться.']
+[1,'Что такое документирование?','Создание и поддержание документов, фиксирующих сведения о продукте, системе, проекте и правилах работы с ними.'],
+[1,'Что определяют до написания документа?','Целевую аудиторию, её уровень знаний, цель документа и необходимые действия читателя.'],
+[1,'Что такое single source publishing?','Повторное использование одного источника содержимого в разных документах или форматах.'],
+[1,'Для чего нужны шаблоны?','Они задают структуру и оформление документов, обеспечивают единообразие и ускоряют подготовку материалов.'],
+[1,'Каковы цели автоматизации документации?','Повышение управляемости жизненного цикла документации и снижение трудоёмкости и ресурсоёмкости процессов.'],
+[2,'Для чего применяется Help & Manual?','Для разработки структурированной справочной и технической документации и её публикации в различных форматах.'],
+[2,'Что задаёт техническое задание?','Требования к продукту и результату работ; оно служит основой для разработки и проверки документации.'],
+[2,'Назови основные критерии отбора проектов.','Стратегическое соответствие, финансовая и коммерческая эффективность, техническая реализуемость, риски и ограничения.'],
+[2,'Что показывают ROI, NPV и IRR?','Финансовые показатели, используемые при оценке эффективности проекта и инвестиций.'],
+[3,'Что такое ПМИ?','Программа и методика испытаний — документ, определяющий этапы, проверки, условия и критерии оценки результата испытаний.'],
+[3,'Что такое критический путь?','Самая длинная по длительности цепочка зависимых работ; задержка на ней влияет на общий срок проекта.'],
+[3,'Что такое резерв времени?','Допустимая задержка некритической работы, не влияющая на срок завершения проекта в пределах резерва.'],
+[3,'Назови признаки проекта.','Цель, ограниченность по времени и ресурсам, уникальность, изменения, комплексность и определённые границы.'],
+[3,'Почему важна документация в госконтракте?','Она фиксирует требования и результаты, помогает подтвердить соответствие контракту и передать продукт заказчику.'],
+[4,'Что определяет содержание проекта?','Какие работы входят в проект, какой результат должен быть создан и где проходят границы проекта.'],
+[4,'Для чего нужна декомпозиция работ?','Чтобы разделить большой объём на управляемые задачи, оценить их и назначить ответственных.'],
+[4,'Что показывает расписание проекта?','Когда и в какой последовательности выполняются работы, каковы их длительности и зависимости.'],
+[4,'Что такое веха?','Значимое событие или контрольная точка в расписании проекта.'],
+[5,'Что такое позиционирование ИТ-продукта?','Формирование понятного представления о продукте, его аудитории, ценности и отличиях от альтернатив.'],
+[5,'Для чего нужна сегментация аудитории?','Для разделения пользователей на группы со схожими потребностями и особенностями.'],
+[5,'Назови инструменты маркетинга в ИТ.','Контент-маркетинг, SEO, реклама, email-маркетинг, социальные сети и аналитика.'],
+[6,'Что связывает календарный план?','Работы, сроки, исполнителей, доступность ресурсов и затраты.'],
+[6,'Что такое сжатие сроков?','Ускорение выполнения работ, часто за счёт дополнительных ресурсов и увеличения стоимости.'],
+[6,'Что такое наклон стоимости?','Дополнительная стоимость сокращения длительности работы на одну единицу времени.'],
+[6,'Что такое риск проекта?','Неопределённое событие, которое может повлиять на цели, сроки, стоимость или результат проекта.'],
+[6,'Что такое мониторинг проекта?','Регулярное сравнение фактического хода работ с планом и выявление отклонений.'],
+[6,'Что включает закрытие проекта?','Приёмку и передачу результата, завершение обязательств, оформление итогов и сохранение документации.'],
+[7,'Какие показатели используют для оценки хода работ?','Выполнение задач, сроки, затраты, использование ресурсов, качество и достижение контрольных точек.'],
+[7,'Кто такой руководитель проекта?','Лицо, управляющее проектом и отвечающее за достижение его целей и результатов.'],
+[7,'Кто относится к участникам проекта?','Заказчик, спонсор или куратор, руководитель проекта, команда и заинтересованные стороны.'],
+[7,'Для чего нужна репетиция выступления?','Чтобы проверить последовательность рассказа, уложиться во время и заранее проверить оборудование.']
 ];
-let ci=0;function renderCard(){const c=cards[ci];const box=document.getElementById('flashcards');box.innerHTML=`<div class="flash" id="flip"><small>Карточка ${ci+1} из ${cards.length} · нажми, чтобы перевернуть</small><strong>${c[0]}</strong><div class="answer">${c[1]}</div></div>`;document.getElementById('flip').onclick=e=>e.currentTarget.classList.toggle('show')}
-document.getElementById('nextcard').onclick=()=>{ci=(ci+1)%cards.length;renderCard()};renderCard();
+let selectedLesson=0,ci=0;
+const filter=document.getElementById('cardfilter');
+filter.innerHTML='<button class="btn primary" data-lesson="0">Все уроки</button>'+pageIds.map((_,i)=>'<button class="btn" data-lesson="'+(i+1)+'">Урок '+(i+1)+'</button>').join('');
+filter.querySelectorAll('button').forEach(b=>b.onclick=()=>{selectedLesson=Number(b.dataset.lesson);ci=0;filter.querySelectorAll('button').forEach(x=>x.classList.toggle('primary',x===b));renderCard()});
+let shownCards=cards;
+function renderCard(){shownCards=selectedLesson?cards.filter(c=>c[0]===selectedLesson):cards;if(ci>=shownCards.length)ci=0;const c=shownCards[ci];document.getElementById('flashcards').innerHTML='<div class="flash" id="flip"><small>Урок '+c[0]+' · карточка '+(ci+1)+' из '+shownCards.length+' · нажми, чтобы перевернуть</small><strong>'+c[1]+'</strong><div class="answer">'+c[2]+'</div></div>';document.getElementById('flip').onclick=e=>e.currentTarget.classList.toggle('show')}
+document.getElementById('nextcard').onclick=()=>{ci=(ci+1)%shownCards.length;renderCard()};renderCard();
 const questions=[
-['Что является главным отличительным признаком проекта?',['Постоянное повторение операций','Временный характер и уникальный результат','Отсутствие ограничений'],'Временный характер и уникальный результат'],
-['Что входит в проектный треугольник?',['Сроки, стоимость, содержание','Команда, заказчик, подрядчик','Качество, реклама, продажи'],'Сроки, стоимость, содержание'],
-['Кто отвечает за управление проектом и достижение его целей?',['Заказчик','Руководитель проекта','Пользователь'],'Руководитель проекта'],
-['Какой критерий относится к финансовой эффективности?',['ROI, NPV, IRR','Цвет интерфейса','Количество совещаний'],'ROI, NPV, IRR'],
-['Что означает ПМИ?',['План маркетинговых исследований','Программа и методика испытаний','Перечень материалов и изделий'],'Программа и методика испытаний'],
-['Какова одна из главных функций документа?',['Передача информации','Увеличение бюджета','Сокращение команды'],'Передача информации'],
-['Что такое принцип единого источника?',['Создание отдельного текста для каждого формата','Повторное использование содержимого в разных форматах','Отказ от шаблонов'],'Повторное использование содержимого в разных форматах'],
-['Какие три основы хорошей презентации названы в материалах?',['Контент, дизайн, выступление','Шрифт, цвет, анимация','Тема, дата, аудитория'],'Контент, дизайн, выступление']
+[1,'Что необходимо определить до написания документа?',['Цвет обложки','Целевую аудиторию и задачу документа','Количество страниц'],'Целевую аудиторию и задачу документа'],
+[1,'Что означает single source publishing?',['Один источник для разных форматов','Один документ для одного пользователя','Отказ от шаблонов'],'Один источник для разных форматов'],
+[2,'Какой документ задаёт требования к продукту?',['Техническое задание','Рекламный буклет','Протокол совещания'],'Техническое задание'],
+[2,'Что относится к критериям отбора проекта?',['Только личные предпочтения','Стратегическое соответствие и реализуемость','Только количество сотрудников'],'Стратегическое соответствие и реализуемость'],
+[3,'Для чего нужна ПМИ?',['Для расчёта зарплаты','Для определения порядка и критериев испытаний','Для рекламы продукта'],'Для определения порядка и критериев испытаний'],
+[3,'Что произойдёт при задержке работы на критическом пути?',['Может сдвинуться срок проекта','Ничего не изменится','Уменьшится бюджет'],'Может сдвинуться срок проекта'],
+[4,'На какой вопрос отвечает содержание проекта?',['Что нужно сделать?','Кто купит продукт?','Где хранится архив?'],'Что нужно сделать?'],
+[4,'Что показывает расписание проекта?',['Только бюджет','Когда и в какой последовательности выполняются работы','Только список участников'],'Когда и в какой последовательности выполняются работы'],
+[5,'Для чего нужна сегментация?',['Для деления аудитории на группы','Для расчёта критического пути','Для оформления ПМИ'],'Для деления аудитории на группы'],
+[5,'Что относится к инструментам ИТ-маркетинга?',['Сетевой график','SEO и контент-маркетинг','Акт приёмки'],'SEO и контент-маркетинг'],
+[6,'Какие работы влияют на общий срок при сокращении проекта?',['Только некритические','Работы критического пути','Любые случайные работы'],'Работы критического пути'],
+[6,'Что такое мониторинг?',['Сравнение факта с планом','Закрытие договора','Создание рекламы'],'Сравнение факта с планом'],
+[6,'Что обычно происходит при добавлении ресурсов для ускорения работ?',['Срок может сократиться, стоимость вырасти','Срок и стоимость всегда снижаются','Качество автоматически растёт'],'Срок может сократиться, стоимость вырасти'],
+[7,'Что оценивают при контроле хода работ?',['Только настроение команды','Сроки, затраты, выполнение и качество','Только число совещаний'],'Сроки, затраты, выполнение и качество'],
+[7,'Кто координирует выполнение проекта?',['Руководитель проекта','Случайный пользователь','Только подрядчик'],'Руководитель проекта'],
+[7,'Что нужно сделать перед выступлением?',['Не проверять оборудование','Провести репетицию и проверить технику','Убрать выводы'],'Провести репетицию и проверить технику']
 ];
-const qb=document.getElementById('quizbox');questions.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<b>${i+1}. ${q[0]}</b>`+q[1].map((a,j)=>`<label><input type="radio" name="q${i}" value="${a.replaceAll('"','&quot;')}"> ${a}</label>`).join('');qb.appendChild(d)});
-document.getElementById('checkquiz').onclick=()=>{let score=0;questions.forEach((q,i)=>{const a=document.querySelector(`input[name="q${i}"]:checked`);if(a&&a.value===q[2])score++});document.getElementById('quizresult').textContent=`Результат: ${score} из ${questions.length}. ${score===questions.length?'Отлично!':score>=5?'Хороший результат — повтори темы, где были ошибки.':'Повтори конспекты и попробуй ещё раз.'}`};
-document.getElementById('search').addEventListener('input',e=>{const s=e.target.value.trim().toLowerCase();if(!s)return;const candidates=pages.filter(p=>p.id!=='cards'&&p.id!=='quiz');let best=candidates.map(p=>({p,n:(p.innerText.toLowerCase().match(new RegExp(s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'))||[]).length})).sort((a,b)=>b.n-a.n)[0];if(best&&best.n){show(best.p.id);}});
+const qb=document.getElementById('quizbox');questions.forEach((q,i)=>{const d=document.createElement('div');d.className='q';d.innerHTML='<b>'+i+1+'. Урок '+q[0]+'. '+q[1]+'</b>'+q[2].map(a=>'<label><input type="radio" name="q'+i+'" value="'+a.replaceAll('"','&quot;')+'"> '+a+'</label>').join('');qb.appendChild(d)});
+document.getElementById('checkquiz').onclick=()=>{let score=0;questions.forEach((q,i)=>{const a=document.querySelector('input[name="q'+i+'"]:checked');if(a&&a.value===q[3])score++});document.getElementById('quizresult').textContent='Результат: '+score+' из '+questions.length+'. '+(score===questions.length?'Отлично!':score>=11?'Хороший результат — повтори темы с ошибками.':'Повтори конспекты и попробуй ещё раз.')};
+document.getElementById('search').addEventListener('keydown',e=>{if(e.key==='Enter'){const s=e.target.value.trim().toLowerCase();if(!s)return;const hits=pageIds.map(id=>({id,n:(document.getElementById(id).innerText.toLowerCase().split(s).length-1)})).sort((a,b)=>b.n-a.n);if(hits[0].n)show(hits[0].id)}});
 updateProgress();
 </script></body></html>
